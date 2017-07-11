@@ -44,7 +44,7 @@ The following interface is optional, can be used to monitor traffic for the vari
 
 ## Proxy
 
-The appliance exposes an HTTP/HTTPS proxy to filter the connections and manage the traffic that is sent to/through it. There is currently no certificate handling mechanism in place, a user can upload a custom certificate for HTTPS proxying, but the default certificate for SSL Bumping is generated on the host and, at current state of progess, cannot be changed from the configuration interface. A step exists for that feature in the roadmap.
+The appliance exposes an HTTP/HTTPS proxy to filter the connections and manage the traffic that is sent to/through it. There is currently no certificate handling mechanism in place, a user can upload a custom certificate for HTTPS proxying, but the default certificate for SSL Bumping is generated on the host and, at current state of progess, cannot be changed from the configuration interface. A step exists for that feature in the roadmap, in the meantime it is possible to manually install the certificate as trusted on any client by downloading it from [here](https://download.atalayasec.net/CA.pem)
 
 - Service status: enable or disable the proxy service
 - SSL Bumping: enable or disable SSL interception to allow the scanners to check even encrypted connections and content. Note that this is to all effects a Man In The Middle configuration, so expect reduced performance - especially on slower hardware - and security warning from all mayor browsers.
