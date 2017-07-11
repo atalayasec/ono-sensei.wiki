@@ -1,3 +1,5 @@
+The current state of the application is an `Alpha Technological Preview`
+
 # Appliance
 
 Once the appliance ISO is downloaded it can be booted on any system providing a x86_64 architecture with or without a hard drive. The hard drive is required for persistence of configuration, but the appliance can run from memory just as well.
@@ -42,7 +44,7 @@ The following interface is optional, can be used to monitor traffic for the vari
 
 ## Proxy
 
-The appliance exposes an HTTP/HTTPS proxy to filter the connections and manage the traffic that is sent to/through it.
+The appliance exposes an HTTP/HTTPS proxy to filter the connections and manage the traffic that is sent to/through it. There is currently no certificate handling mechanism in place, a user can upload a custom certificate for HTTPS proxying, but the default certificate for SSL Bumping is generated on the host and, at current state of progess, cannot be changed from the configuration interface. A step exists for that feature in the roadmap.
 
 - Service status: enable or disable the proxy service
 - SSL Bumping: enable or disable SSL interception to allow the scanners to check even encrypted connections and content. Note that this is to all effects a Man In The Middle configuration, so expect reduced performance - especially on slower hardware - and security warning from all mayor browsers.
